@@ -630,6 +630,16 @@
     "originalSha256": "223461faf3637f29cf9c11340d8726be727a80e400605bbb26c56c8194dac6ee"
   },
   {
+    "key": "guide-ueda-funeral-benefit-header",
+    "source": "src/assets/editorial/unique/guide-ueda-funeral-benefit-header.webp",
+    "subject": "初冬の朝、画面外の窓からの柔らかな光が差す木の箪笥の上に置いた、浅い引き出しを少し開けた無地の木の文箱と中の無地の生成りの紙、白い水仙を一輪挿した白磁の一輪挿し、たたんだ藍色の木綿の布",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "777f511670472660337f7b5b11a58853c58c2da1aeef686bbe6ff3a3d291e1a3",
+    "originalFile": "gpt-image-2-ueda-funeral-benefit-header.png",
+    "originalSha256": "9ca40d63d5c2e2389f76c7e6a0efa3e7b7ad7cb61a8b6b5e590d3656f5c0f508"
+  },
+  {
     "key": "guide-welfare-funeral-header",
     "source": "src/assets/editorial/unique/guide-welfare-funeral-header.webp",
     "subject": "淡いリネンに置いた無地の封筒と白い野の花",

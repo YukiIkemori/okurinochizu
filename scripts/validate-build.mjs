@@ -155,6 +155,11 @@ for (const item of [...content.articles, ...content.regions, ...content.faciliti
     const problem = topLabelProblem(item);
     if (problem) fail(item.slug, problem);
   } else if (!isFacility(item) && item.referral.topLabel !== undefined) fail(item.slug, 'referral.topLabel belongs to region pages only; urgent guides keep the generic top row.');
+  // A guide written for one municipality (`regions` holds exactly one slug, e.g. 「上田市の葬祭費」) ends with
+  // that region page's consultation block: the same destination and heading. It has no top row (so it is
+  // never an urgent guide) and no in-article note (README「市町村ごとの手続きの記事」).
+  const cityGuideRegion = !isRegion && !isFacility(item) && item.regions?.length === 1 ? regionBySlug.get(item.regions[0]) : null;
+  if (cityGuideRegion && (new URL(item.referral.href).href !== new URL(cityGuideRegion.referral.href).href || item.referral.label !== cityGuideRegion.referral.label || item.inlineReferralAfter !== undefined || item.category === 'urgent')) fail(item.slug, `A guide for one municipality ends with the consultation block of its region page (${cityGuideRegion.slug}: ${cityGuideRegion.referral.href}), without a top row or an in-article note.`);
   // 「まず知っておきたいこと」 and 「早見表」 only restate the page: no provider name, and every figure
   // they show (amounts, times, phone numbers) must already appear in the page's own text.
   const ownText = normalize([item.lead, item.answer, ...item.sections.flatMap(s => [s.heading, ...s.paragraphs, ...(s.bullets || []), ...(s.table?.headers || []), ...(s.table?.rows.flat() || []), s.note || '']), ...(item.faq || []).flatMap(faq => [faq.q, faq.a])].join(' '));
@@ -353,6 +358,7 @@ for (const [route, { $, ids }] of pages) {
       const slug = editorialContent.slug;
       if (destination.origin + destination.pathname !== expected.origin + expected.pathname || link.attr('data-content-slug') !== slug || destination.searchParams.get('utm_content') !== `${slug}-${link.attr('data-placement')}`) fail(route, "A consultation link must lead to the page's recorded referral destination with its own placement.");
       if (photoFacility && link.attr('data-region') !== photoFacility.region) fail(route, "A facility page's consultation link belongs to the region where the facility stands.");
+      if (photoArticle?.regions.length === 1 && link.attr('data-region') !== photoArticle.regions[0]) fail(route, "A one-municipality guide's consultation link belongs to that region.");
     }
     const note = card;
     const lastContentSelector = photoArticle?.faq?.length ? '.faq' : '.prose-section';
