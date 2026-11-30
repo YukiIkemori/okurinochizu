@@ -590,6 +590,16 @@
     "originalSha256": "c98dd0d0cb1cc85636d372ed9c93e581cb14d2c44f5e5e4a67adb62e329be806"
   },
   {
+    "key": "guide-saku-funeral-benefit-header",
+    "source": "src/assets/editorial/unique/guide-saku-funeral-benefit-header.webp",
+    "subject": "初冬の午後、画面外の窓からの柔らかな光が差す古い木の棚に置いた、蓋を閉じた無地の杉の曲げわっぱの丸い木箱、赤い実のついた南天の小枝を一本挿した灰色の焼き締めの小さな壺、たたんだ生成りの木綿の布",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "21d9b13c4708e9395dfb7a8e4c2ed96cbafc3b9b1d6f46a87ed1efc6cd7ccefe",
+    "originalFile": "gpt-image-2-saku-funeral-benefit-header.png",
+    "originalSha256": "6fd269eaa1adc8fea47b6694cc7870a8976be8a171929cb004bbf1fc4542a0fe"
+  },
+  {
     "key": "guide-secular-funeral-header",
     "source": "src/assets/editorial/unique/guide-secular-funeral-header.webp",
     "subject": "文字のないレコードと無地の紙ジャケット",

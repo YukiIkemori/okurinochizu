@@ -1,6 +1,6 @@
 # おくりの地図
 
-長野県東信・群馬県西毛の13自治体を対象にした、葬儀・お墓・終活の情報メディア。32記事、13地域案内、公営の斎場・火葬場の案内（`/facilities/`、現在は佐久平斎場・大星斎場・すみれケ丘聖苑・かぶら聖苑・依田窪斎場の5ページ）を静的HTMLで配信し、つばさ公益社の関連する公式ページへ案内します。
+長野県東信・群馬県西毛の13自治体を対象にした、葬儀・お墓・終活の情報メディア。33記事、13地域案内、公営の斎場・火葬場の案内（`/facilities/`、現在は佐久平斎場・大星斎場・すみれケ丘聖苑・かぶら聖苑・依田窪斎場の5ページ）を静的HTMLで配信し、つばさ公益社の関連する公式ページへ案内します。
 
 - 正式ドメイン：`https://okurinochizu.jp/`
 - Firebase：`okurinochizu` / Hosting
@@ -62,7 +62,7 @@ Firebase認証は環境設定のsecret `FIREBASE_TOKEN` を使用。独自ドメ
    - 記事：搬送・亡くなった直後・費用・家族葬など、読者が葬儀社への連絡を決める場面の記事（2026-11-03 運営者決定、従来どおり）。
    - 地域ページ：佐久市（saku）・上田市（ueda）・富岡市（tomioka）の3ページだけ。家族葬を行う会場の節（`family-funeral`）の直後に置きます（2026-11-20 運営者決定。家族葬の会場の節があり、その自治体につばさ公益社の式場がある地域）。安中市（提供エリア外）とほかの地域には置きません。対象を増やすときは、運営者の決定を得てから `scripts/validate-build.mjs` の `regionInlineNotes` と本書を直します。
 
-市町村ごとの手続きの記事（`regions` に地域を1つだけ持つ記事。最初のページは `/guides/ueda-funeral-benefit/`＝上田市の葬祭費）に置くのも、末尾の相談ブロックだけです。冒頭の相談行と本文中の一文は置きません。`referral` の `href` と `label` は、その地域ページの `referral` と同じにします（上田市の葬祭費は上田市のページと同じ `https://so-gi.com/nagano/ueda`）。`utm_content` は `{記事のslug}-article-end`、GA4 の `region` はその地域の slug です。決まりは後述の「市町村ごとの手続きの記事」にまとめています。
+市町村ごとの手続きの記事（`regions` に地域を1つだけ持つ記事。最初のページは `/guides/ueda-funeral-benefit/`＝上田市の葬祭費、2026-12-01 に `/guides/saku-funeral-benefit/`＝佐久市の葬祭費を追加）に置くのも、末尾の相談ブロックだけです。冒頭の相談行と本文中の一文は置きません。`referral` の `href` と `label` は、その地域ページの `referral` と同じにします（上田市の葬祭費は上田市のページと同じ `https://so-gi.com/nagano/ueda`、佐久市の葬祭費は佐久市のページと同じ `https://so-gi.com/nagano/saku`）。`utm_content` は `{記事のslug}-article-end`、GA4 の `region` はその地域の slug です。決まりは後述の「市町村ごとの手続きの記事」にまとめています。
 
 斎場ページ（`/facilities/*`）に置くのは末尾の相談ブロックだけです。冒頭の相談行と本文中の一文は置きません。リンク先と見出しは、その施設が立つ自治体の地域ページ（`facility.region`）の `referral` をそのまま使い、施設のデータには相談先を持たせません（佐久平斎場は佐久市のページと同じ `https://so-gi.com/nagano/saku`）。`utm_content` は `{施設のslug}-article-end`、GA4 の `region` は施設が立つ地域の slug です。
 
@@ -109,7 +109,7 @@ Firebase認証は環境設定のsecret `FIREBASE_TOKEN` を使用。独自ドメ
 
 ### 市町村ごとの手続きの記事（2026-11-30 追加）
 
-「上田市 葬祭費」のように、市町村名と手続きの名前で探す人に答える記事です（最初のページは `/guides/ueda-funeral-benefit/`＝上田市の葬祭費）。新しいページの型や部品は作らず、記事（`content.json` の `articles`、型は `Article`）のテンプレートと項目をそのまま使います。
+「上田市 葬祭費」のように、市町村名と手続きの名前で探す人に答える記事です（最初のページは `/guides/ueda-funeral-benefit/`＝上田市の葬祭費。2026-12-01 に `/guides/saku-funeral-benefit/`＝佐久市の葬祭費を追加）。新しいページの型や部品は作らず、記事（`content.json` の `articles`、型は `Article`）のテンプレートと項目をそのまま使います。
 
 - **データ**：`slug` は `<地域のslug>-<手続き>`（`ueda-funeral-benefit`）。`title` は「上田市の葬祭費｜…」のように市町村名と手続きの名前で始め、そのページが答えることだけを並べます（H1と一覧の題名は「｜」の前）。`regions` にはその地域の slug を1つだけ入れます。`category` は既存の6つから選びます（葬祭費は `cost`）。
 - **相談先**：末尾の相談ブロックだけです。`referral` の `href` と `label` をその地域ページ（`regions[0]`）の `referral` と同じにし、`topLabel` と `inlineReferralAfter` は付けません。電話番号・`tel:` リンク・電話ボタンも置きません（公的な窓口の電話番号は、本文に文字で書けます）。ビルド検証は、`regions` が1つの記事について、宛先と見出しが地域ページと一致すること、本文中の一文がないこと、`urgent` でないこと、リンクの `data-region` がその地域であることを確かめます。

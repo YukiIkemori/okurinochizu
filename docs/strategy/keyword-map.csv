@@ -9,6 +9,7 @@ region,keyword_family,primary_url,supporting_url,intent,priority,measured_monthl
 佐久市,お墓・永代供養,/regions/saku/,/guides/grave-selection/,供養と承継,P2,未取得,検索意図に基づく設計。各自治体別の検索量は取得していない
 佐久市,互助会・解約,/regions/saku/,/guides/mutual-aid-cancellation/,契約の切り替え,P2,未取得,検索意図に基づく設計。各自治体別の検索量は取得していない
 佐久市,葬祭費・死亡後の手続き,/regions/saku/,/guides/funeral-benefit/,行政申請,P2,未取得,検索意図に基づく設計。各自治体別の検索量は取得していない
+佐久市,佐久市の葬祭費（支給額・窓口と郵送・必要なもの・期限）,/guides/saku-funeral-benefit/,/guides/funeral-benefit/,行政申請,P1,未取得,運営者が確認したGoogleサジェスト（2026-12-01 の依頼時点）に「佐久市 葬祭費」。検索量は取得していない。市町村ごとの手続きの記事の2本目
 佐久市,終活・事前相談,/regions/saku/,/guides/preconsultation/,事前に不安を解消,P2,未取得,検索意図に基づく設計。各自治体別の検索量は取得していない
 上田市,家族葬,/regions/ueda/,/guides/family-funeral/,葬儀形式と相談,P1,未取得,検索意図に基づく設計。各自治体別の検索量は取得していない
 上田市,葬儀・お葬式,/regions/ueda/,/guides/first-day/,地域の段取りと相談,P1,未取得,検索意図に基づく設計。各自治体別の検索量は取得していない
