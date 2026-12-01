@@ -1302,7 +1302,8 @@
       "related": [
         "first-day",
         "cremation-permit",
-        "distant-family"
+        "distant-family",
+        "year-end-crematorium"
       ],
       "referral": {
         "href": "https://so-gi.com/call",
@@ -1325,6 +1326,451 @@
       "publishedAt": "2026-11-05",
       "updatedAt": "2026-11-13",
       "inlineReferralAfter": "steps"
+    },
+    {
+      "slug": "year-end-crematorium",
+      "title": "年末年始の火葬場の休み｜佐久・上田・富岡・安中の5斎場（2026–27）",
+      "category": "funeral",
+      "description": "2026年12月から2027年1月にかけての年末年始に、佐久平斎場・大星斎場・依田窪斎場・すみれケ丘聖苑・かぶら聖苑が休みになる日を、公式の案内に沿ってまとめました。この期間の友引の日、年末年始の死亡届と火葬許可証の受け取り、火葬が年明けになるときに葬儀社へ聞くことも説明します。",
+      "answer": "年末年始に休みになる日は、斎場ごとに違います。佐久平斎場は1月1日と友引の日、すみれケ丘聖苑（安中市）とかぶら聖苑（富岡市）は友引の日と1月1日・2日、大星斎場と依田窪斎場（上田市）は12月31日の正午または14時から1月2日までです。2026年から2027年にかけては、旧暦から数えると12月30日と1月5日が友引に当たります。年末年始の死亡届は、佐久市・上田市・小諸市・東御市・軽井沢町・安中市の案内では宿直や守衛室などが受け取りますが、火葬許可証を受け取れる時間は市町で違います。",
+      "lead": "年末年始に休みになる日は、斎場ごとに違います。佐久平斎場は1月1日と友引の日、すみれケ丘聖苑（安中市）とかぶら聖苑（富岡市）は友引の日と1月1日・2日、大星斎場と依田窪斎場（上田市）は12月31日の正午または14時から1月2日までです。2026年から2027年にかけては、旧暦から数えると12月30日と1月5日が友引に当たります。年末年始の死亡届は、佐久市・上田市・小諸市・東御市・軽井沢町・安中市の案内では宿直や守衛室などが受け取りますが、火葬許可証を受け取れる時間は市町で違います。",
+      "keyPoints": [
+        "1月1日は、佐久平斎場・大星斎場・依田窪斎場・すみれケ丘聖苑・かぶら聖苑の5か所とも休みです。",
+        "佐久平斎場は1月1日と友引の日、すみれケ丘聖苑とかぶら聖苑は友引の日と1月1日・2日が休業日です。",
+        "大星斎場と依田窪斎場は、12月31日の正午（東御市の案内）または14時（長和町の案内）から1月2日まで休みです。",
+        "旧暦から数えると、2026年12月30日と2027年1月5日は友引に当たります。六曜は慣習なので、休みになる日は予約のときに確かめます。",
+        "閉庁日の死亡届は、6市町の案内では宿直や守衛室などが受け取ります。火葬許可証を受け取れる時間は市町で違います。"
+      ],
+      "sections": [
+        {
+          "id": "closed-days",
+          "heading": "5斎場の年末年始の休み：1月1日はどこも休み、前後は斎場で違う",
+          "paragraphs": [
+            "東信・西毛の公営の斎場5か所が年末年始に休む日は、下の表のとおりです。1月1日は5か所とも休みで、その前後は斎場によって違います。予約の方法や使用料は、表の斎場名から各斎場の案内へ進めます。"
+          ],
+          "table": {
+            "compact": true,
+            "headers": [
+              "斎場",
+              "年末年始の休み",
+              "友引の日"
+            ],
+            "rows": [
+              [
+                "佐久平斎場",
+                "1月1日",
+                "休み"
+              ],
+              [
+                "大星斎場・依田窪斎場",
+                "12月31日の正午または14時から1月2日まで",
+                "案内に記載なし"
+              ],
+              [
+                "すみれケ丘聖苑",
+                "1月1日・1月2日",
+                "休み"
+              ],
+              [
+                "かぶら聖苑",
+                "1月1日・2日。通夜は12月31日から1月2日まで",
+                "休み。通夜は友引の前日"
+              ]
+            ],
+            "links": [
+              {
+                "row": 0,
+                "column": 0,
+                "text": "佐久平斎場",
+                "href": "/facilities/sakudaira-saijo/"
+              },
+              {
+                "row": 1,
+                "column": 0,
+                "text": "大星斎場",
+                "href": "/facilities/oboshi-saijo/"
+              },
+              {
+                "row": 1,
+                "column": 0,
+                "text": "依田窪斎場",
+                "href": "/facilities/yodakubo-saijo/"
+              },
+              {
+                "row": 2,
+                "column": 0,
+                "text": "すみれケ丘聖苑",
+                "href": "/facilities/sumiregaoka-seien/"
+              },
+              {
+                "row": 3,
+                "column": 0,
+                "text": "かぶら聖苑",
+                "href": "/facilities/kabura-seien/"
+              }
+            ]
+          },
+          "note": "大星斎場と依田窪斎場が友引の日に火葬できるかどうかは、上田市・東御市・長和町・青木村の案内に書かれていません。"
+        },
+        {
+          "id": "rules",
+          "heading": "斎場ごとの決まり：大星斎場と依田窪斎場は、休みが始まる時刻が案内で違う",
+          "paragraphs": [
+            "佐久平斎場（佐久市長土呂）の休業日は、1月1日と友引の日です。佐久広域連合の利用案内は、広域連合長が必要と認めるときは休業日などを変更することがあるとしています。12月31日と1月2日・3日は、友引に当たらなければ、決まりのうえでは休業日に入りません。",
+            "大星斎場と依田窪斎場（どちらも上田市）は、年末の休みが始まる時刻が案内によって違います。東御市の火葬場の案内は「12月31日正午から1月2日まで」、長和町の斎場の案内は「12月31日14時から1月2日まで」、青木村の出生・死亡の案内は「年末年始（12月31日午後〜1月2日）のみ休業」としています。上田市の死亡届の案内には、斎場の休業日が書かれていません。12月31日に火葬を考えるときは、何時の火葬まで受け付けるかを予約のときに確かめてください。",
+            "すみれケ丘聖苑（安中市中野谷）の休業日は、友引の日と1月1日・1月2日です。安中市の斎場の案内に書かれています。",
+            "かぶら聖苑（富岡市上黒岩）は、富岡市の施設概要のページによると、火葬と葬儀・告別式が友引の日と1月1日・2日、通夜式が友引の日の前日と12月31日・1月1日・2日に休みになります。聖苑のご利用案内では、式場の通夜は翌日の午前の葬儀とセットで使う決まりです。年末に聖苑の式場を使うときは、通夜の日と葬儀の日の両方が空いているかを確かめます。"
+          ],
+          "paragraphLinks": [
+            {
+              "paragraph": 0,
+              "text": "佐久広域連合の利用案内",
+              "href": "https://www.areasaku.or.jp/fs/7/6/1/3/6/_/%E4%BD%90%E4%B9%85%E5%B9%B3%E6%96%8E%E5%A0%B4%E5%8F%8A%E3%81%B3%E9%9C%8A%E6%9F%A9%E8%BB%8A%E3%81%AE%E5%88%A9%E7%94%A8%E6%A1%88%E5%86%85_%E4%BB%A4%E5%92%8C8%E5%B9%B45%E6%9C%881%E6%97%A5%EF%BC%9A%E3%80%90%E6%94%B9%E8%A8%82%E7%89%88%E3%80%91.pdf"
+            },
+            {
+              "paragraph": 1,
+              "text": "東御市の火葬場の案内",
+              "href": "https://www.city.tomi.nagano.jp/category/sougi/130294.html"
+            },
+            {
+              "paragraph": 1,
+              "text": "長和町の斎場の案内",
+              "href": "https://www.town.nagawa.nagano.jp/kurashi/sogi_bochi/993.html"
+            },
+            {
+              "paragraph": 1,
+              "text": "青木村の出生・死亡の案内",
+              "href": "https://www.vill.aoki.nagano.jp/zyuuminnka/shuseishibou.html"
+            },
+            {
+              "paragraph": 2,
+              "text": "安中市の斎場の案内",
+              "href": "https://www.city.annaka.lg.jp/page/1537.html"
+            },
+            {
+              "paragraph": 3,
+              "text": "富岡市の施設概要のページ",
+              "href": "https://www.city.tomioka.lg.jp/www/contents/1000000000228/index.html"
+            },
+            {
+              "paragraph": 3,
+              "text": "聖苑のご利用案内",
+              "href": "https://www.kabura-seien.jp/guide.html"
+            }
+          ]
+        },
+        {
+          "id": "tomobiki",
+          "heading": "2026年12月30日と2027年1月5日は友引に当たる",
+          "paragraphs": [
+            "佐久平斎場・すみれケ丘聖苑・かぶら聖苑は、年末年始に友引の日が重なると、その日も休みになります。友引は暦に書かれる六曜のひとつで、旧暦の月と日から決まります。国立国会図書館の「日本の暦」は、旧暦の月ごとに1日（ついたち）に当てる六曜が決まっていて、そこから順に割り当てていくと説明しています。",
+            "旧暦の月は、新月（朔）の日を1日として始まります。国立天文台の暦要項では、この時期の新月は2026年12月9日と2027年1月8日です。ここから数えると、年末年始の前後の友引は、2026年12月24日（木曜日）、12月30日（水曜日）、2027年1月5日（火曜日）、1月10日（日曜日）です。",
+            "六曜は暦の慣習です。もとになる旧暦について、国立天文台の暦Wikiは、すでに廃止されていて、当時の暦法の手順どおりに計算して公表する機関はないと説明しています。そのため、上の日付は公的に発表されたものではなく、新月の日から数えたものです。実際に休みになる日は、予約のときに斎場か市町村の窓口で確かめてください。",
+            "この日付を各斎場の決まりに当てはめると、12月29日から1月5日までの休業日は下の表のようになります。佐久平斎場は12月30日と1月1日、すみれケ丘聖苑とかぶら聖苑は12月30日と1月1日・2日に火葬ができません。12月31日は、この3か所の火葬の休業日には当たりません。"
+          ],
+          "paragraphLinks": [
+            {
+              "paragraph": 0,
+              "text": "国立国会図書館の「日本の暦」",
+              "href": "https://www.ndl.go.jp/koyomi/chapter3/s3.html"
+            },
+            {
+              "paragraph": 1,
+              "text": "2026年12月9日",
+              "href": "https://eco.mtk.nao.ac.jp/koyomi/yoko/2026/rekiyou263.html"
+            },
+            {
+              "paragraph": 1,
+              "text": "2027年1月8日",
+              "href": "https://eco.mtk.nao.ac.jp/koyomi/yoko/2027/rekiyou273.html"
+            },
+            {
+              "paragraph": 2,
+              "text": "国立天文台の暦Wiki",
+              "href": "https://eco.mtk.nao.ac.jp/koyomi/wiki/C2C0B1A2C2C0CDDBCEF1.html"
+            }
+          ],
+          "table": {
+            "headers": [
+              "日付と、当たる決まり",
+              "休業日になる斎場"
+            ],
+            "rows": [
+              [
+                "12月29日（火）、友引の前日",
+                "かぶら聖苑（通夜）"
+              ],
+              [
+                "12月30日（水）、友引",
+                "佐久平斎場、すみれケ丘聖苑、かぶら聖苑（火葬・葬儀）"
+              ],
+              [
+                "12月31日（木）、年末の休み",
+                "大星斎場・依田窪斎場（正午または14時から）、かぶら聖苑（通夜）"
+              ],
+              [
+                "1月1日（金）、年始の休み",
+                "5か所すべて"
+              ],
+              [
+                "1月2日（土）、年始の休み",
+                "大星斎場、依田窪斎場、すみれケ丘聖苑、かぶら聖苑"
+              ],
+              [
+                "1月4日（月）、友引の前日",
+                "かぶら聖苑（通夜）"
+              ],
+              [
+                "1月5日（火）、友引",
+                "佐久平斎場、すみれケ丘聖苑、かぶら聖苑（火葬・葬儀）"
+              ]
+            ]
+          },
+          "note": "1月3日（日）は、5か所とも案内にある休業日に当たりません。休業日でない日に予約が取れるかどうかは、予約のときに分かります。大星斎場と依田窪斎場は、友引の日の扱いが案内に書かれていないため、表には年末年始の休みだけを入れています。"
+        },
+        {
+          "id": "notices",
+          "heading": "2026–27年だけのお知らせは、12月2日の時点で出ていない",
+          "paragraphs": [
+            "ここまでの休みは、毎年の決まりです。2026年12月2日の時点で、佐久広域連合のお知らせ、佐久市・上田市・小諸市・東御市・軽井沢町・富岡市・安中市の新着情報、かぶら聖苑のホームページを見たかぎり、この年末年始の火葬場の休みや、死亡届の受付についての個別のお知らせは出ていませんでした。",
+            "日付の入った案内で見つかったのは、佐久市の休日・夜間窓口のページにある、12月31日（木曜）は年末年始休業のため夜間窓口を開かないという1件です。この窓口は証明書の交付などを扱うところで、死亡届は扱いません。",
+            "大星斎場と依田窪斎場については、利用する上田市・東御市・長和町・青木村の案内をもとにしています。この先、斎場や市町村から年末年始のお知らせが出た場合は、そちらが優先します。"
+          ],
+          "paragraphLinks": [
+            {
+              "paragraph": 1,
+              "text": "佐久市の休日・夜間窓口のページ",
+              "href": "https://www.city.saku.nagano.jp/kurashi/kyujitsuyakan/kyujitsuyakan.html"
+            }
+          ]
+        },
+        {
+          "id": "death-notice",
+          "heading": "年末年始の死亡届と火葬許可証：受け取れる時間は市町で違う",
+          "paragraphs": [
+            "火葬には、市町村が出す火葬許可証が必要です。許可証は死亡届を出した市町村で受け取るので、役所が閉まる年末年始は、「届を誰が受け取るか」と「許可証をいつ受け取れるか」を分けて確かめます。主な7市町の案内は、下の表のとおりです。",
+            "閉庁日の死亡届は、佐久市・上田市・小諸市・東御市・軽井沢町・安中市の6市町の案内では、宿直や守衛室などが受け取ります。年末年始の閉庁日を日付で書いているのは上田市の案内だけで、12月29日から1月3日までです。ほかの案内は「年末年始」「閉庁日」「休日」と書いているか、閉庁日に触れていません。"
+          ],
+          "paragraphLinks": [
+            {
+              "paragraph": 0,
+              "text": "火葬許可証",
+              "href": "/guides/cremation-permit/"
+            }
+          ],
+          "table": {
+            "compact": true,
+            "headers": [
+              "市町",
+              "閉庁日の死亡届",
+              "火葬許可証"
+            ],
+            "rows": [
+              [
+                "佐久市",
+                "本庁の宿直室（1階の時間外受付）。夜間の宿直は死亡届を預からない",
+                "発行・交付は午前8時30分〜午後5時15分"
+              ],
+              [
+                "上田市",
+                "本庁舎と丸子・真田・武石の各地域自治センターの宿直が預かる",
+                "閉庁日の扱いは案内に記載なし"
+              ],
+              [
+                "小諸市",
+                "休日・夜間も宿直室で受け付ける",
+                "閉庁日の扱いは案内に記載なし"
+              ],
+              [
+                "東御市",
+                "宿直に提出。来庁の前に電話で日時を相談",
+                "休日の受付は午前9時30分〜午後4時"
+              ],
+              [
+                "軽井沢町",
+                "閉庁時間は当直窓口",
+                "開庁日か、日直の時間帯（年末年始は8時30分〜17時15分）に発行"
+              ],
+              [
+                "富岡市",
+                "案内に記載なし",
+                "案内に記載なし"
+              ],
+              [
+                "安中市",
+                "本庁舎と松井田支所の守衛室",
+                "閉庁時の扱いは案内に記載なし"
+              ]
+            ],
+            "links": [
+              {
+                "row": 0,
+                "column": 0,
+                "text": "佐久市",
+                "href": "https://www.city.saku.nagano.jp/kurashi/koseki_juminhyo/koseki/todokede.html"
+              },
+              {
+                "row": 1,
+                "column": 0,
+                "text": "上田市",
+                "href": "https://www.city.ueda.nagano.jp/soshiki/simin/2218.html"
+              },
+              {
+                "row": 2,
+                "column": 0,
+                "text": "小諸市",
+                "href": "https://www.city.komoro.lg.jp/soshikikarasagasu/shiminseikatsubu/shiminka/2/2/1959.html"
+              },
+              {
+                "row": 3,
+                "column": 0,
+                "text": "東御市",
+                "href": "https://www.city.tomi.nagano.jp/category/kosekich/163833.html"
+              },
+              {
+                "row": 4,
+                "column": 0,
+                "text": "軽井沢町",
+                "href": "https://www.town.karuizawa.lg.jp/page/15086.html"
+              },
+              {
+                "row": 5,
+                "column": 0,
+                "text": "富岡市",
+                "href": "https://www.city.tomioka.lg.jp/www/contents/1613961353969/index.html"
+              },
+              {
+                "row": 6,
+                "column": 0,
+                "text": "安中市",
+                "href": "https://www.city.annaka.lg.jp/page/24933.html"
+              }
+            ]
+          }
+        },
+        {
+          "id": "municipalities",
+          "heading": "市町ごとの違い：佐久市・東御市・軽井沢町は、許可証を出す時間を案内している",
+          "paragraphs": [
+            "佐久市は、死亡届を出すと市が火葬と霊柩車を予約し、許可証を交付します。許可証を発行・交付できる時間は午前8時30分〜午後5時15分で、休日（土曜・日曜・祝日・年末年始休業期間）の窓口は本庁の宿直室（1階の時間外受付）です。市の休日・夜間窓口の案内は、死亡届は火葬場の手配ができないため、宿直（夜間）では預かれないとしています。年末年始に届け出るときも、午前8時30分〜午後5時15分の間に本庁の宿直室へ届け出ることになります。",
+            "東御市は、閉庁日の死亡届を宿直に出します。来庁する前に宿直へ電話して、届け出る日時を相談します。市の火葬場の案内は、死亡届の受付・埋火葬許可証の交付・斎場使用料の支払いについて、休日の受付時間を午前9時30分から午後4時までとしています。年末年始がこの「休日」に入るかどうかは、案内に書かれていません。",
+            "軽井沢町は、土曜・日曜・祝日と年末年始の8時30分から17時15分までは町の職員が日直をしていて、この時間帯に埋火葬許可証と斎場・霊柩車の使用許可書を発行します。17時15分から翌日の8時30分までは、委託を受けた事業者が電話対応や出生届・婚姻届などの受領を行う時間で、許可証は発行されません。",
+            "上田市・小諸市・安中市の案内には、閉庁日に届け出た場合に火葬許可証をいつ受け取れるかが書かれていません。小諸市の死亡届の案内は、佐久平斎場の本予約を市役所の窓口（午前8時30分〜午後5時15分）で行うとしています。安中市は、休日や業務終了後の届出は守衛室が受け取り、後日、市民課が書類を審査するとしています。富岡市の死亡届の案内は、火葬の予約をしてから届け出るよう求めていますが、窓口の受付時間や閉庁日の扱いには触れていません。この4市で年末年始に届け出るときは、許可証の受け取り方を、葬儀社か市役所に確かめてください。",
+            "御代田町・立科町・佐久穂町・小海町・長和町・青木村の窓口は、上の表に入れていません。各町村の案内は、このページの下の「地域の案内」から進めます。"
+          ],
+          "paragraphLinks": [
+            {
+              "paragraph": 3,
+              "text": "小諸市の死亡届の案内",
+              "href": "https://www.city.komoro.lg.jp/soshikikarasagasu/shiminseikatsubu/shiminka/1/2/5/1123.html"
+            }
+          ]
+        },
+        {
+          "id": "schedule",
+          "heading": "火葬が年明けになるとき：24時間の決まりと、葬儀社に聞くこと",
+          "paragraphs": [
+            "墓地、埋葬等に関する法律の第3条は、ほかの法令に別の定めがある場合などを除き、亡くなってから24時間が過ぎるまでは火葬してはならないと定めています。これは「これより早くは火葬できない」という決まりで、何日以内に火葬するという期限はこの法律にありません。",
+            "年末年始は、この24時間に斎場の休業日が重なります。たとえば12月30日の午後4時に亡くなった場合、24時間が過ぎるのは12月31日の午後4時です。佐久平斎場・すみれケ丘聖苑・かぶら聖苑の最も遅い火葬は午後1時30分か午後3時に始まり、大星斎場と依田窪斎場は12月31日の正午または14時から休みに入るので、その日の火葬には間に合いません。1月1日は5か所とも休みです。決まりのうえで最も早い火葬の日は、佐久平斎場が1月2日、ほかの4か所が1月3日になります。予約が埋まっていれば、さらに先になります。",
+            "火葬を待つ間は、故人を自宅や施設に寝かせておく「安置」が続きます。火葬の日が延びると、安置の日数も延びます。葬儀社に頼むときは、次のことを聞いておきます。友引を避けた日程の組み方は、友引と葬儀の日程の記事で説明しています。"
+          ],
+          "paragraphLinks": [
+            {
+              "paragraph": 0,
+              "text": "墓地、埋葬等に関する法律",
+              "href": "https://laws.e-gov.go.jp/law/323AC0000000048"
+            },
+            {
+              "paragraph": 2,
+              "text": "友引と葬儀の日程の記事",
+              "href": "/guides/funeral-schedule/"
+            }
+          ],
+          "bullets": [
+            "火葬ができる最も早い日時はいつか（斎場の休業日と、予約の空き）",
+            "火葬の日まで、どこに安置するか。面会できる時間はいつか",
+            "安置が1日延びると、費用がどれだけ増えるか",
+            "死亡届を誰がいつ出し、火葬許可証をいつ受け取るか"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "死亡届の期限の最終日が年末年始の休みに当たるときは、どうなりますか？",
+          "a": "佐久市の案内は、届出期間（死亡の事実を知った日から7日以内）の末日が日曜その他の休日や届出先の市町村の休日に当たるときは、その翌日が期間の末日になるとしています。上田市の案内も、7日目が土曜日・日曜日・休日・祝日の場合は次の開庁日が届出期限になるとしています。ただし、火葬には火葬許可証が必要なので、実際には火葬の日より前に届け出ることになります。"
+        }
+      ],
+      "sources": [
+        "saku-crematorium-guide-2026",
+        "saku-crematorium",
+        "tomi-crematorium",
+        "nagawa-crematorium",
+        "aoki-death",
+        "ueda-death-notice",
+        "annaka-crematorium",
+        "tomioka-kabura-outline",
+        "kabura-seien-guide",
+        "kabura-seien-top",
+        "ndl-rokuyo",
+        "naoj-sakubo-2026",
+        "naoj-sakubo-2027",
+        "naoj-kyureki",
+        "saku-holiday-window",
+        "saku-death",
+        "komoro-death",
+        "komoro-holiday",
+        "tomi-death",
+        "karuizawa-koseki-notice",
+        "karuizawa-night-duty",
+        "tomioka-death-notice",
+        "tomioka-kabura-booking",
+        "annaka-counter-change",
+        "burial-law"
+      ],
+      "related": [
+        "funeral-schedule",
+        "cremation-permit",
+        "funeral-flow"
+      ],
+      "referral": {
+        "href": "https://so-gi.com/call",
+        "label": "葬儀の相談は、つばさ公益社へ",
+        "note": ""
+      },
+      "regions": [
+        "saku",
+        "komoro",
+        "karuizawa",
+        "miyota",
+        "tateshina",
+        "sakuho",
+        "koumi",
+        "ueda",
+        "tomi",
+        "nagawa",
+        "aoki",
+        "annaka",
+        "tomioka"
+      ],
+      "keywords": [
+        "火葬場 年末年始",
+        "火葬場 年末年始 休み",
+        "火葬場 年末年始 営業",
+        "正月 火葬場 休み",
+        "年末年始 葬儀",
+        "年末年始 葬儀日程",
+        "上田市 火葬場 休み",
+        "佐久平斎場 年末年始",
+        "大星斎場 年末年始",
+        "依田窪斎場 年末年始",
+        "すみれケ丘聖苑 年末年始",
+        "かぶら聖苑 年末年始",
+        "友引 2026年12月",
+        "友引 2027年1月",
+        "死亡届 年末年始"
+      ],
+      "publishedAt": "2026-12-02",
+      "updatedAt": "2026-12-02"
     },
     {
       "slug": "chief-mourner",
@@ -5493,7 +5939,8 @@
       "related": [
         "death-procedures",
         "first-day",
-        "grave-closure"
+        "grave-closure",
+        "year-end-crematorium"
       ],
       "referral": {
         "href": "https://so-gi.com/inquiry/",
@@ -5825,7 +6272,8 @@
         "cremation-permit",
         "saku-funeral-benefit",
         "funeral-benefit",
-        "distant-family"
+        "distant-family",
+        "year-end-crematorium"
       ],
       "referral": {
         "href": "https://so-gi.com/nagano/saku",
@@ -6101,7 +6549,8 @@
         "distant-family",
         "death-procedures",
         "ueda-funeral-benefit",
-        "funeral-benefit"
+        "funeral-benefit",
+        "year-end-crematorium"
       ],
       "referral": {
         "href": "https://so-gi.com/nagano/ueda",
@@ -6308,7 +6757,8 @@
         "hospital-transport",
         "funeral-etiquette",
         "cremation-permit",
-        "funeral-benefit"
+        "funeral-benefit",
+        "year-end-crematorium"
       ],
       "referral": {
         "href": "https://so-gi.com/nagano/komoro",
@@ -6555,7 +7005,8 @@
         "family-funeral",
         "hospital-transport",
         "cremation-permit",
-        "funeral-benefit"
+        "funeral-benefit",
+        "year-end-crematorium"
       ],
       "referral": {
         "href": "https://so-gi.com/nagano/tomi",
@@ -6835,7 +7286,8 @@
         "hospital-transport",
         "distant-family",
         "one-day-funeral",
-        "funeral-benefit"
+        "funeral-benefit",
+        "year-end-crematorium"
       ],
       "referral": {
         "href": "https://so-gi.com/nagano/karuizawa",
@@ -7033,7 +7485,8 @@
         "hospital-transport",
         "estimate-checklist",
         "cremation-permit",
-        "funeral-benefit"
+        "funeral-benefit",
+        "year-end-crematorium"
       ],
       "referral": {
         "href": "https://so-gi.com/nagano/miyota",
@@ -7248,7 +7701,8 @@
         "hospital-transport",
         "funeral-benefit",
         "death-procedures",
-        "grave-selection"
+        "grave-selection",
+        "year-end-crematorium"
       ],
       "referral": {
         "href": "https://so-gi.com/nagano/tateshina",
@@ -7571,7 +8025,8 @@
         "family-funeral",
         "hospital-transport",
         "cremation-permit",
-        "funeral-benefit"
+        "funeral-benefit",
+        "year-end-crematorium"
       ],
       "referral": {
         "href": "https://so-gi.com/nagano/sakuho",
@@ -7902,7 +8357,8 @@
         "family-funeral",
         "hospital-transport",
         "cremation-permit",
-        "funeral-benefit"
+        "funeral-benefit",
+        "year-end-crematorium"
       ],
       "referral": {
         "href": "https://so-gi.com/nagano/koumi",
@@ -8243,7 +8699,8 @@
         "family-funeral",
         "hospital-transport",
         "cremation-permit",
-        "funeral-benefit"
+        "funeral-benefit",
+        "year-end-crematorium"
       ],
       "referral": {
         "href": "https://so-gi.com/nagano/nagawa",
@@ -8584,7 +9041,8 @@
         "family-funeral",
         "hospital-transport",
         "cremation-permit",
-        "funeral-benefit"
+        "funeral-benefit",
+        "year-end-crematorium"
       ],
       "referral": {
         "href": "https://so-gi.com/nagano/aoki",
@@ -8810,7 +9268,8 @@
         "hospital-transport",
         "cremation-permit",
         "funeral-cost",
-        "funeral-benefit"
+        "funeral-benefit",
+        "year-end-crematorium"
       ],
       "referral": {
         "href": "https://so-gi.com/gunma/tomioka/hall-tomioka",
@@ -9104,7 +9563,8 @@
         "hospital-transport",
         "family-funeral",
         "funeral-benefit",
-        "death-procedures"
+        "death-procedures",
+        "year-end-crematorium"
       ],
       "referral": {
         "href": "https://so-gi.com/gunma/tomioka/hall-tomioka",
@@ -9546,6 +10006,7 @@
         "funeral-flow",
         "cremation-permit",
         "funeral-schedule",
+        "year-end-crematorium",
         "family-funeral",
         "direct-cremation"
       ],
@@ -9878,6 +10339,7 @@
         "funeral-flow",
         "cremation-permit",
         "funeral-schedule",
+        "year-end-crematorium",
         "death-procedures",
         "estimate-checklist"
       ],
@@ -10282,6 +10744,7 @@
         "funeral-flow",
         "cremation-permit",
         "funeral-schedule",
+        "year-end-crematorium",
         "family-funeral",
         "estimate-checklist"
       ],
@@ -10857,6 +11320,7 @@
         "funeral-flow",
         "cremation-permit",
         "funeral-schedule",
+        "year-end-crematorium",
         "family-funeral",
         "estimate-checklist"
       ],
@@ -11201,6 +11665,7 @@
         "funeral-flow",
         "cremation-permit",
         "funeral-schedule",
+        "year-end-crematorium",
         "death-procedures",
         "estimate-checklist"
       ],

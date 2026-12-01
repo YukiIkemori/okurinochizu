@@ -670,6 +670,16 @@
     "originalSha256": "93d0593bfd64b54c13d0cbf824c9359c703db26e1f1bc88b682274f2fde4270f"
   },
   {
+    "key": "guide-year-end-crematorium-header",
+    "source": "src/assets/editorial/unique/guide-year-end-crematorium-header.webp",
+    "subject": "【暫定・新規生成ではない】障子越しの朝の光と木の床（guide-welfare-funeral-interlude と同じ画像。2026年11月10日以降どのページにも掲載していない本文中用の1枚を、冒頭用として再利用。2026年12月2日の画像生成APIの要求が、APIキーの期限切れ（401 expired_secret_key）で画像を返さなかったため。新しいキーで1回生成して差し替える）",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "303703847e63ef9c977c16dd47e7aa54c0923aefc23006881d82f9b7e7a7af79",
+    "originalFile": "gpt-image-2-welfare-funeral-interlude.png",
+    "originalSha256": "93d0593bfd64b54c13d0cbf824c9359c703db26e1f1bc88b682274f2fde4270f"
+  },
+  {
     "key": "guides-header",
     "source": "src/assets/editorial/still-life.png",
     "subject": "無地のノート、鉛筆、茶器",

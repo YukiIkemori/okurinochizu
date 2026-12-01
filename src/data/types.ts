@@ -7,7 +7,9 @@ export type Section = {
   paragraphLinks?: (InlineLink & { paragraph: number })[];
   bullets?: string[];
   ordered?: boolean;
-  table?: { headers: string[]; rows: string[][]; links?: (InlineLink & { row: number; column: number })[] };
+  /** `compact`: a table of three short columns that must fit a phone without scrolling sideways (the
+   *  cells give up their minimum width, as the fee tables on facility pages do). */
+  table?: { headers: string[]; rows: string[][]; links?: (InlineLink & { row: number; column: number })[]; compact?: boolean };
   note?: string;
 };
 export type Source = { id: string; title: string; url: string; checkedAt: string; note?: string };

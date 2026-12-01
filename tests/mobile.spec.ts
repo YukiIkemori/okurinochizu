@@ -35,7 +35,7 @@ test('small-screen navigation, reading and table layouts remain usable', async (
   await expectNoHorizontalOverflow(page);
   await page.locator('.related-articles .directory-heading').getByRole('link', { name: '記事一覧', exact: true }).click();
   await expect(page).toHaveURL('/guides/');
-  await expect(page.locator('.article-list > li')).toHaveCount(33);
+  await expect(page.locator('.article-list > li')).toHaveCount(34);
   await page.getByRole('link', { name: '墓じまいは何から始める？', exact: true }).click();
   const question = page.locator('.faq details').first();
   await question.locator('summary').click();
@@ -225,4 +225,33 @@ test('the region page reads well at 390 and 320 pixels: summary, quick facts and
   const boxes = await row.evaluate(element => ({ row: element.getBoundingClientRect().toJSON(), link: element.querySelector('a')!.getBoundingClientRect().toJSON(), provider: element.querySelector('.referral-top-provider')!.getClientRects().length }));
   expect(boxes.link.right).toBeLessThanOrEqual(boxes.row.right + 0.5);
   expect(boxes.provider).toBe(1);
+});
+
+test('the year-end guide fits a phone: three-column tables without sideways scrolling, links to the five facility pages, one consultation block', async ({ page }) => {
+  await isolateAnalytics(page);
+  for (const width of [390, 320]) {
+    await page.setViewportSize({ width, height: 844 });
+    await page.goto('/guides/year-end-crematorium/');
+    await expectNoHorizontalOverflow(page);
+    await expect(page.locator('.key-points')).toBeInViewport();
+    // Tables marked `compact` show every column inside the text column, and no cell is squeezed to a sliver.
+    const tables = page.locator('.prose-section .table-scroll--compact');
+    await expect(tables).toHaveCount(2);
+    for (const table of await tables.evaluateAll(all => all.map(element => ({ columns: element.querySelectorAll('thead th').length, client: element.clientWidth, scroll: element.scrollWidth, narrowest: Math.min(...Array.from(element.querySelectorAll('th, td')).map(cell => cell.getBoundingClientRect().width)) })))) {
+      expect(table.columns).toBe(3);
+      expect(table.scroll).toBeLessThanOrEqual(table.client + 1);
+      expect(table.narrowest).toBeGreaterThanOrEqual(56);
+    }
+    const results = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa']).analyze();
+    expect(results.violations, JSON.stringify(results.violations, null, 2)).toEqual([]);
+  }
+  // The first table names the five facilities and leads to their pages; the national guide on scheduling is linked from the body.
+  expect(await page.locator('#closed-days table tbody th a').evaluateAll(links => links.map(link => link.getAttribute('href')))).toEqual(['sakudaira-saijo', 'oboshi-saijo', 'yodakubo-saijo', 'sumiregaoka-seien', 'kabura-seien'].map(slug => `/facilities/${slug}/`));
+  await expect(page.locator('.prose-section a[href="/guides/funeral-schedule/"]')).toHaveCount(1);
+  // A guide for several municipalities: the end block only, no top row, in-article note or phone element.
+  await expect(page.locator('[data-provider-link]')).toHaveCount(1);
+  await expect(page.locator('.referral-top, .referral-inline, a[href^="tel:"]')).toHaveCount(0);
+  await expect(page.locator('.article-body > .faq + section.referral-card a')).toHaveText('つばさ公益社のページを見る');
+  await page.locator('#closed-days table tbody th a').first().click();
+  await expect(page).toHaveURL('/facilities/sakudaira-saijo/');
 });

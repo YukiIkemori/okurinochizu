@@ -243,6 +243,10 @@ tbody th { font-weight: 600; }
    The row label breaks only at its space (「霊安室 24時間まで」), never inside a word. */
 .article-shell--facility :is(th, td) { min-width: 0; }
 .article-shell--facility tbody th { width: 44%; word-break: keep-all; overflow-wrap: anywhere; }
+/* Guides: a table marked `compact` (three short columns) gives up the minimum cell width in the same way. */
+.table-scroll--compact :is(th, td) { min-width: 0; }
+.table-scroll--compact thead th { white-space: normal; }
+.table-scroll--compact tbody th { width: 30%; }
 .faq { margin-top: 44px; scroll-margin-top: 12px; }
 .faq details { border-bottom: 1px solid var(--line); }
 .faq summary { cursor: pointer; padding: 13px 0; font-weight: 600; line-height: 1.7; }

@@ -137,7 +137,9 @@ for (const item of [...content.articles, ...content.regions, ...content.faciliti
         const target = url.pathname.match(/^\/guides\/([^/]+)\/$/)?.[1];
         // A facility page may also link, from its body, to the region pages of the municipalities that use it.
         const usingRegion = isFacility(item) && item.regions.includes(url.pathname.match(/^\/regions\/([^/]+)\/$/)?.[1]);
-        if (usingRegion ? url.search || url.hash : !target || !articleBySlug.has(target) || target === item.slug || url.search) fail(item.slug, `Contextual link must lead directly to another guide${isFacility(item) ? ' or to a region that uses the facility' : ''}: ${link.href}`);
+        // A guide may link, from its body, to a recorded facility page (README「斎場・火葬場のページ」). Region pages may not.
+        const guideToFacility = content.articles.includes(item) && facilityBySlug.has(url.pathname.match(/^\/facilities\/([^/]+)\/$/)?.[1]);
+        if (usingRegion || guideToFacility ? url.search || url.hash : !target || !articleBySlug.has(target) || target === item.slug || url.search) fail(item.slug, `Contextual link must lead directly to another guide${isFacility(item) ? ' or to a region that uses the facility' : content.articles.includes(item) ? ' or to a facility page' : ''}: ${link.href}`);
         destinations.push(url.pathname);
         contextualLinks++;
       } else {
