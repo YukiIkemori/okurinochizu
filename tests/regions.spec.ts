@@ -14,7 +14,7 @@ const regions = [
 const linkText = 'つばさ公益社のページを見る';
 // The top row of a region page names what its destination shows (README「相談先の表示」).
 // 「◯◯の式場」: the provider's regional page lists a hall inside the municipality; 「◯◯周辺の式場」: only
-// halls in neighbouring municipalities; 安中市 leads to the page of one hall in 富岡市.
+// halls in neighbouring municipalities. 安中市 leads to its own page (hall in 松井田町, 2026-12-12).
 const topLabels: Record<string, string> = {
   saku: '佐久市の式場と費用を見る（つばさ公益社）', ueda: '上田市の式場と費用を見る（つばさ公益社）',
   komoro: '小諸市の式場と費用を見る（つばさ公益社）', tomi: '東御市の式場と費用を見る（つばさ公益社）',
@@ -22,7 +22,7 @@ const topLabels: Record<string, string> = {
   tateshina: '立科町周辺の式場と費用を見る（つばさ公益社）', sakuho: '佐久穂町周辺の式場と費用を見る（つばさ公益社）',
   koumi: '小海町周辺の式場と費用を見る（つばさ公益社）', nagawa: '長和町周辺の式場と費用を見る（つばさ公益社）',
   aoki: '青木村周辺の式場と費用を見る（つばさ公益社）',
-  annaka: 'つばさホール富岡の案内を見る（つばさ公益社）', tomioka: '富岡市の式場と費用を見る（つばさ公益社）',
+  annaka: '安中市の式場と費用を見る（つばさ公益社）', tomioka: '富岡市の式場と費用を見る（つばさ公益社）',
 };
 // Region pages with the one-sentence in-article note, and the section it follows.
 const inlineNotes: Record<string, string> = { saku: 'family-funeral', ueda: 'family-funeral', tomioka: 'family-funeral' };
