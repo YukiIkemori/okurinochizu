@@ -18,7 +18,7 @@ const registry = new Map((read('../src/data/sources.json') as Source[]).map(sour
 const region = (slug: string) => content.regions.find(item => item.slug === slug)!;
 const usedIn = (slug: string) => content.facilities.filter(facility => facility.regions.includes(slug));
 const japaneseDate = (date: string) => { const [y, m, d] = date.split('-').map(Number); return `${y}年${m}月${d}日`; };
-const linkText = 'つばさ公益社のページを見る';
+const destinations = JSON.parse(readFileSync(new URL('../src/data/referral-destinations.json', import.meta.url), 'utf8')) as Record<string, { action: string; note: string }>;
 const phone = { width: 390, height: 844 };
 
 test.beforeEach(async ({ page }) => { await isolateAnalytics(page); });
@@ -90,20 +90,24 @@ test('every facility page shows the summary, quick facts, contents and one heade
   }
 });
 
-test('a facility page carries only the end consultation block of the region where it stands', async ({ page }) => {
+test('a facility page carries the note after its booking section and the end block, both leading to the region where it stands', async ({ page }) => {
   for (const facility of content.facilities) {
     const home = region(facility.region);
     await page.goto(`/facilities/${facility.slug}/`);
     const links = page.locator('[data-provider-link]');
-    await expect(links).toHaveCount(1);
-    await expect(page.locator('.referral-top, .referral-inline')).toHaveCount(0);
+    await expect(links).toHaveCount(2);
+    await expect(page.locator('.referral-top')).toHaveCount(0);
+    const note = page.locator('.article-body > #booking + p.referral-inline');
+    await expect(note).toHaveText('葬儀についての相談は、つばさ公益社へ。');
+    await expect(note.locator('a')).toHaveAttribute('data-placement', 'in-article');
+    await expect(note.locator('a')).toHaveAttribute('data-region', facility.region);
     const block = page.locator('.article-body > section.referral-card');
     await expect(block).toHaveCount(1);
     await expect(block.getByRole('heading', { level: 2 })).toHaveText(home.referral.label);
     await expect(block.locator('a')).toHaveCount(1);
-    await expect(block.locator('a')).toHaveText(linkText);
+    await expect(block.locator('a')).toHaveText(destinations[home.referral.href].action);
     await expect(block.locator('a')).toHaveAttribute('data-placement', 'article-end');
-    await expect(block.locator('p:not(.referral-action)')).toHaveCount(1);
+    await expect(block.locator('p:not(.referral-action)')).toHaveText(destinations[home.referral.href].note);
     await expect(block.locator('img, svg, picture, button, form')).toHaveCount(0);
     // After the last section; only the collapsed source note sits between the block and related navigation.
     await expect(page.locator('.article-body > .prose-section + .referral-card')).toHaveCount(1);

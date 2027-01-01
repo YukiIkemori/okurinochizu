@@ -3,7 +3,7 @@ import { expect, test } from './fixtures';
 import { readFileSync } from 'node:fs';
 import { isolateAnalytics } from './helpers';
 const content = JSON.parse(readFileSync(new URL('../src/data/content.json', import.meta.url), 'utf8')) as {
-  articles: { slug: string; category: string; faq: unknown[]; inlineReferralAfter?: string; keyPoints?: string[] }[];
+  articles: { slug: string; category: string; referral: { href: string; label: string }; faq: unknown[]; inlineReferralAfter?: string; keyPoints?: string[] }[];
   regions: { slug: string; keyPoints?: string[]; inlineReferralAfter?: string; referral: { href: string; topLabel?: string } }[];
 };
 
@@ -11,7 +11,8 @@ const regions = [
   ['saku', '佐久市'], ['ueda', '上田市'], ['komoro', '小諸市'], ['tomi', '東御市'], ['karuizawa', '軽井沢町'],
   ['miyota', '御代田町'], ['tateshina', '立科町'], ['sakuho', '佐久穂町'], ['koumi', '小海町'], ['nagawa', '長和町'], ['aoki', '青木村'], ['annaka', '安中市'], ['tomioka', '富岡市'],
 ];
-const linkText = 'つばさ公益社のページを見る';
+// What each destination shows: the end block's link text and line, recorded once per destination.
+const destinations = JSON.parse(readFileSync(new URL('../src/data/referral-destinations.json', import.meta.url), 'utf8')) as Record<string, { action: string; note: string }>;
 // The top row of a region page names what its destination shows (README「相談先の表示」).
 // 「◯◯の式場」: the provider's regional page lists a hall inside the municipality; 「◯◯周辺の式場」: only
 // halls in neighbouring municipalities. 安中市 leads to its own page (hall in 松井田町, 2026-12-12).
@@ -25,17 +26,17 @@ const topLabels: Record<string, string> = {
   annaka: '安中市の式場と費用を見る（つばさ公益社）', tomioka: '富岡市の式場と費用を見る（つばさ公益社）',
 };
 // Region pages with the one-sentence in-article note, and the section it follows.
-const inlineNotes: Record<string, string> = { saku: 'family-funeral', ueda: 'family-funeral', tomioka: 'family-funeral' };
+const inlineNotes: Record<string, string> = { saku: 'family-funeral', ueda: 'family-funeral', tomi: 'family-funeral', tomioka: 'family-funeral' };
 
 /** The end block: heading, one plain line, one link — after the body or FAQ and before related navigation. */
-async function expectEndBlockBeforeNavigation(page: Page, hasFaq = false) {
+async function expectEndBlockBeforeNavigation(page: Page, href: string, hasFaq = false, label = '葬儀の相談は、つばさ公益社へ') {
   const block = page.locator('.article-body > section.referral-card');
   await expect(block).toHaveCount(1);
-  await expect(block.getByRole('heading', { level: 2 })).toHaveText('葬儀の相談は、つばさ公益社へ');
+  await expect(block.getByRole('heading', { level: 2 })).toHaveText(label);
   await expect(block.locator('a')).toHaveCount(1);
-  await expect(block.locator('a')).toHaveText(linkText);
+  await expect(block.locator('a')).toHaveText(destinations[href].action);
   await expect(block.locator('a')).toHaveAttribute('data-placement', 'article-end');
-  await expect(block.locator('p:not(.referral-action)')).toHaveCount(1);
+  await expect(block.locator('p:not(.referral-action)')).toHaveText(destinations[href].note);
   await expect(page.locator(`.article-body > ${hasFaq ? '.faq' : '.prose-section'} + .referral-card`)).toHaveCount(1);
   // Only the collapsed source note may sit between the block and related navigation.
   await expect(page.locator('.article-body > .referral-card + .related-articles, .article-body > .referral-card + .source-note + .related-articles')).toHaveCount(1);
@@ -51,7 +52,7 @@ async function expectEndBlockBeforeNavigation(page: Page, hasFaq = false) {
 }
 
 /** The top row: one plain link directly after the summary box (or the lead), on region pages and urgent guides only. */
-async function expectTopRow(page: Page, expected: boolean, hasKeyPoints: boolean, text = linkText) {
+async function expectTopRow(page: Page, expected: boolean, hasKeyPoints: boolean, text: string) {
   const row = page.locator('.article-body > p.referral-top');
   await expect(row).toHaveCount(expected ? 1 : 0);
   if (!expected) return;
@@ -99,7 +100,7 @@ test('all thirteen regional guides show the top row with a concrete label, the e
       await expect(note.locator('a')).toHaveText('つばさ公益社');
       await expect(note.locator('a')).toHaveAttribute('data-placement', 'in-article');
     }
-    await expectEndBlockBeforeNavigation(page);
+    await expectEndBlockBeforeNavigation(page, content.regions.find(region => region.slug === slug)!.referral.href);
     await expectNoPhoneOrPushyElements(page);
     expect(await page.locator('.article-head').textContent()).not.toContain('つばさ');
     expect(await page.locator('.prose-section, .key-points, .quick-facts, .toc').allTextContents()).not.toEqual(expect.arrayContaining([expect.stringContaining('つばさ')]));
@@ -123,8 +124,8 @@ test('all article guides keep the end block after their body or FAQ; only urgent
     if (article.inlineReferralAfter) {
       await expect(page.locator(`.article-body > #${article.inlineReferralAfter} + .referral-inline [data-provider-link]`)).toHaveAttribute('data-placement', 'in-article');
     }
-    await expectTopRow(page, urgent, Boolean(article.keyPoints?.length));
-    await expectEndBlockBeforeNavigation(page, article.faq.length > 0);
+    await expectTopRow(page, urgent, Boolean(article.keyPoints?.length), `${destinations[article.referral.href].action}（つばさ公益社）`);
+    await expectEndBlockBeforeNavigation(page, article.referral.href, article.faq.length > 0, article.category === 'cemetery' ? 'お墓・供養の相談は、つばさ公益社へ' : undefined);
     await expectNoPhoneOrPushyElements(page);
   }
 });
@@ -135,7 +136,7 @@ test('the home page ends with the same block and no other page links to the prov
   const block = page.locator('main .referral-card');
   await expect(page.locator('[data-provider-link]')).toHaveCount(1);
   await expect(block.getByRole('heading', { level: 2 })).toHaveText('葬儀の相談は、つばさ公益社へ');
-  await expect(block.locator('a')).toHaveText(linkText);
+  await expect(block.locator('a')).toHaveText(destinations['https://so-gi.com/hall'].action);
   await expect(block.locator('a')).toHaveAttribute('data-placement', 'home-end');
   await expectNoPhoneOrPushyElements(page);
   await expect(page.locator('a[href^="tel:"]')).toHaveCount(0);

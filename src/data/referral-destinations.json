@@ -1,0 +1,94 @@
+{
+  "https://so-gi.com/call": {
+    "action": "お急ぎの方の案内を見る",
+    "note": "お迎えから安置、打ち合わせまでの流れが載っています。"
+  },
+  "https://so-gi.com/inquiry/": {
+    "action": "相談と資料請求の方法を見る",
+    "note": "電話・LINE・フォームでの相談と、資料請求の案内です。"
+  },
+  "https://so-gi.com/hall": {
+    "action": "式場の場所と設備を見る",
+    "note": "長野県と群馬県にある13か所の式場の一覧です。"
+  },
+  "https://so-gi.com/price": {
+    "action": "料金プランと総額の例を見る",
+    "note": "プランの違いと、火葬料まで足した総額の例が載っています。"
+  },
+  "https://so-gi.com/price/kazokuso2019": {
+    "action": "家族葬の費用と内容を見る",
+    "note": "含まれるものと、火葬料まで足した総額の例が載っています。"
+  },
+  "https://so-gi.com/price/fukushiso2019": {
+    "action": "直葬の費用と内容を見る",
+    "note": "含まれるものと、火葬料まで足した総額の例が載っています。"
+  },
+  "https://so-gi.com/jyumokuso": {
+    "action": "樹木葬の霊園と費用を見る",
+    "note": "西軽井沢と小諸の霊園の、区画ごとの費用が載っています。"
+  },
+  "https://so-gi.com/jyumokuso/kit": {
+    "action": "送骨の費用と流れを見る",
+    "note": "遺骨を送って樹木葬の霊園に納める方法の案内です。"
+  },
+  "https://so-gi.com/relief/cancel": {
+    "action": "積立金の使い方と費用の例を見る",
+    "note": "互助会の積立金を葬儀に使う仕組みと、費用の例です。"
+  },
+  "https://so-gi.com/relief/%e5%a2%93%e3%81%98%e3%81%be%e3%81%84": {
+    "action": "墓じまいの手順と費用を見る",
+    "note": "墓じまいの手順と、かかる費用の目安が載っています。"
+  },
+  "https://so-gi.com/nagano/saku": {
+    "action": "佐久市の式場と費用を見る",
+    "note": "佐久市内の5か所の式場と、料金プランが載っています。"
+  },
+  "https://so-gi.com/nagano/ueda": {
+    "action": "上田市の式場と費用を見る",
+    "note": "上田市内の4か所の式場と、料金プランが載っています。"
+  },
+  "https://so-gi.com/nagano/komoro": {
+    "action": "小諸市の式場と費用を見る",
+    "note": "小諸市内の式場と、料金プランが載っています。"
+  },
+  "https://so-gi.com/nagano/tomi": {
+    "action": "東御市の式場と費用を見る",
+    "note": "東御市内の式場と、料金プランが載っています。"
+  },
+  "https://so-gi.com/gunma/annaka": {
+    "action": "安中市の式場と費用を見る",
+    "note": "安中市内の式場と、料金プランが載っています。"
+  },
+  "https://so-gi.com/gunma/tomioka/hall-tomioka": {
+    "action": "富岡市の式場と費用を見る",
+    "note": "富岡市内の式場の写真と、料金プランが載っています。"
+  },
+  "https://so-gi.com/nagano/karuizawa": {
+    "action": "軽井沢町周辺の式場と費用を見る",
+    "note": "軽井沢町から近い式場と、料金プランが載っています。"
+  },
+  "https://so-gi.com/nagano/miyota": {
+    "action": "御代田町周辺の式場と費用を見る",
+    "note": "御代田町から近い式場と、料金プランが載っています。"
+  },
+  "https://so-gi.com/nagano/tateshina": {
+    "action": "立科町周辺の式場と費用を見る",
+    "note": "立科町から近い式場と、料金プランが載っています。"
+  },
+  "https://so-gi.com/nagano/sakuho": {
+    "action": "佐久穂町周辺の式場と費用を見る",
+    "note": "佐久穂町から近い式場と、料金プランが載っています。"
+  },
+  "https://so-gi.com/nagano/koumi": {
+    "action": "小海町周辺の式場と費用を見る",
+    "note": "小海町から近い式場と、料金プランが載っています。"
+  },
+  "https://so-gi.com/nagano/nagawa": {
+    "action": "長和町周辺の式場と費用を見る",
+    "note": "長和町から近い式場と、料金プランが載っています。"
+  },
+  "https://so-gi.com/nagano/aoki": {
+    "action": "青木村周辺の式場と費用を見る",
+    "note": "青木村から近い式場と、料金プランが載っています。"
+  }
+}
