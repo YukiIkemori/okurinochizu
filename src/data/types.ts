@@ -15,7 +15,7 @@ export type Section = {
 export type Source = { id: string; title: string; url: string; checkedAt: string; note?: string };
 /** `topLabel` (region pages only): the link text of the top consultation row, naming what the
  *  destination page actually shows, e.g. 「佐久市の式場と費用を見る（つばさ公益社）」. Without it the row
- *  uses the generic 「つばさ公益社のページを見る」. The allowed wordings are listed in the README. */
+ *  uses the destination's wording in referral-destinations.json, which region labels must match. The allowed wordings are listed in the README. */
 export type Referral = { href: string; label: string; note: string; topLabel?: string };
 /** One row of a region's or facility's 早見表. With `href`, the whole value becomes the link: `tel:` +
  *  digits for a public office's (or the public facility's own) phone number, or the https URL of one of

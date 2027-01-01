@@ -13,13 +13,14 @@ import Toc from '../../components/Toc.astro';
 import { facilityVisual } from '../../data/visuals';
 import { facilities, regions, articles, facilityUrl, facilityRegion, site } from '../../data/site';
 // A public crematorium or funeral facility. Same parts and order as a region page, without the top
-// consultation row and the in-article note: the only consultation element is the end block, which
-// uses the referral of the region where the facility stands (README「斎場・火葬場のページ」).
+// consultation row. The one-sentence note follows the section on booking, where the reader learns that a
+// funeral company usually books; it and the end block use the referral of the region where the facility stands (README「斎場・火葬場のページ」).
 export function getStaticPaths() { return facilities.map(facility => ({ params: { slug: facility.slug }, props: { facility } })); }
 const { facility } = Astro.props;
 const home = facilityRegion(facility);
 const usedBy = facility.regions.flatMap(slug => regions.filter(region => region.slug === slug));
 const related = facility.related.flatMap(slug => articles.filter(article => article.slug === slug));
+const referral = { referral: home.referral, slug: facility.slug, region: home.slug, intent: 'regional-funeral' };
 const toc = facility.sections.map(({ id, heading }) => ({ id, heading }));
 const schema = [{
   '@context': 'https://schema.org', '@type': 'WebPage', name: facility.pageTitle, description: facility.description,
@@ -39,8 +40,8 @@ const schema = [{
       <QuickFacts facts={facility.quickFacts} />
       <Toc items={toc} variant="inline" />
       <EditorialImage kind={facilityVisual(facility.slug)} />
-      <Sections sections={facility.sections} />
-      <Referral referral={home.referral} slug={facility.slug} region={home.slug} intent="regional-funeral" />
+      <Sections sections={facility.sections} inlineReferral={{ after: 'booking', ...referral }} />
+      <Referral {...referral} />
       <SourceNote ids={facility.sources} />
       <section class="related-articles facility-regions"><header class="directory-heading"><h2>この斎場を使う地域の案内</h2><a class="text-link" href="/regions/">地域の案内</a></header><RegionLinks items={usedBy} /></section>
       <section class="related-articles"><header class="directory-heading"><h2>関連記事</h2><a class="text-link" href="/guides/">記事一覧</a></header><ArticleList items={related} /></section>

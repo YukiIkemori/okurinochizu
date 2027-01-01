@@ -251,7 +251,7 @@ test('the year-end guide fits a phone: three-column tables without sideways scro
   // A guide for several municipalities: the end block only, no top row, in-article note or phone element.
   await expect(page.locator('[data-provider-link]')).toHaveCount(1);
   await expect(page.locator('.referral-top, .referral-inline, a[href^="tel:"]')).toHaveCount(0);
-  await expect(page.locator('.article-body > .faq + section.referral-card a')).toHaveText('つばさ公益社のページを見る');
+  await expect(page.locator('.article-body > .faq + section.referral-card a')).toHaveText('お急ぎの方の案内を見る');
   await page.locator('#closed-days table tbody th a').first().click();
   await expect(page).toHaveURL('/facilities/sakudaira-saijo/');
 });

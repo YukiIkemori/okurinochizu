@@ -28,7 +28,7 @@ test('a guide for one municipality ends with the consultation block of its regio
     const block = page.locator(`.article-body > ${article.faq.length ? '.faq' : '.prose-section'} + section.referral-card`);
     await expect(block, path).toHaveCount(1);
     await expect(block.getByRole('heading', { level: 2 }), path).toHaveText(region.referral.label);
-    await expect(block.locator('a'), path).toHaveText('つばさ公益社のページを見る');
+    await expect(block.locator('a'), path).toHaveText(`${region.name}の式場と費用を見る`);
     const destination = new URL(await block.locator('a').getAttribute('href') || '');
     expect(destination.origin + destination.pathname, path).toBe(region.referral.href);
     expect(destination.searchParams.get('utm_content'), path).toBe(`${article.slug}-article-end`);
